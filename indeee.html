@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Information Form</title>
+</head>
+<body>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student Information</legend>
+
+      <p>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required>
+      </p>
+
+      <p>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required>
+      </p>
+
+      <p>
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age" min="1" max="120">
+      </p>
+
+      <p>
+        <span>Gender:</span><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+      </p>
+
+      <p>
+        <label for="subject">Favourite Subject:</label><br>
+        <select id="subject" name="subject">
+          <option value="">-- Select a subject --</option>
+          <option value="Mathematics">Mathematics</option>
+          <option value="Computer Science">Computer Science</option>
+          <option value="Physics">Physics</option>
+        </select>
+      </p>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </fieldset>
+  </form>
+
+</body>
+</html>
